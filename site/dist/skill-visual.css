@@ -1,0 +1,48 @@
+.skill-tile{border-color:#ffffffb0;box-shadow:inset 0 1px 0 #ffffffaa,0 8px 24px #6967a408}
+.skill-tone-0{background:linear-gradient(145deg,#edf3ff,#e0e1ff 65%,#eaddff)}
+.skill-tone-1{background:radial-gradient(ellipse at 60% 90%,#8076b5,transparent 60%),linear-gradient(140deg,#27273f,#4e4475)}
+.skill-showcase{grid-template-columns:210px minmax(0,1fr);gap:24px;align-items:start}
+.skill-mosaic-pair{gap:18px}
+.skill-mosaic-pair .skill-tile{min-height:300px;padding:25px 24px 0;border-radius:20px;background:linear-gradient(145deg,#fff 5%,#f0f4ff 75%,#e9eaff);border:1px solid #fff;box-shadow:0 8px 28px #5a6c9e0c;overflow:hidden;display:flex;flex-direction:column}
+.skill-mosaic-pair .skill-tone-1{background:linear-gradient(145deg,#fff 5%,#f3efff 75%,#ebe7fb)}
+.skill-mosaic-pair .skill-tile h3{font-size:18px;line-height:1.5;color:#30334d;max-width:100%;margin:0 0 10px;min-height:54px}
+.skill-mosaic-pair .skill-tile p{font-size:13px;color:#8b8ea5;line-height:1.8;max-width:100%;min-height:47px}
+.skill-mosaic-pair .text-card-action{width:auto;height:auto;display:block;background:none;margin-top:13px;color:#7461c8;font-size:12px;align-self:flex-start}
+.skill-mosaic-pair .skill-art{position:relative;inset:auto;transform:none;opacity:1;width:100%;height:140px;margin:25px 0 0;display:flex;align-items:flex-start;justify-content:center;filter:none}
+.skill-demo-check{width:100%;max-width:260px;background:#ffffffdc;border:1px solid #fff;border-radius:12px 12px 0 0;padding:13px 16px;box-shadow:0 10px 32px #6982ba16;transform:translateY(5px)}
+.demo-toolbar{display:flex;gap:4px;align-items:center;margin-bottom:14px}
+.demo-toolbar i{width:4px;height:4px;background:#d8def3;border-radius:50%}
+.demo-toolbar span{font:8px ui-monospace,monospace;letter-spacing:1px;color:#a1a9c2;margin-left:auto}
+.demo-check-row{display:flex;align-items:center;gap:8px;font-size:10px;color:#858ca6;margin-top:9px}
+.demo-check-row b{width:15px;height:15px;background:#ecf7f5;color:#74afa2;border-radius:50%;font-size:9px;display:grid;place-items:center}
+.demo-check-row em{margin-left:auto;color:#88a99f;font-size:8px;font-style:normal}
+.skill-demo-flow{position:relative;display:flex;align-items:center;gap:6px;margin-top:27px;padding:21px 12px 36px;background:#ffffff9c;border:1px solid white;border-radius:12px;box-shadow:0 10px 32px #8b6eba12;white-space:nowrap}
+.skill-demo-flow>span{font-size:9px;background:linear-gradient(135deg,#eeeaff,#f7f5ff);border:1px solid #e6e0fc;padding:8px 7px;border-radius:7px;color:#8c7bb8}
+.skill-demo-flow>i{font-size:11px;color:#b0a5ce;font-style:normal}
+.demo-flow-caption{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#b5a8ce;font:7px ui-monospace,monospace;letter-spacing:1px}
+.skill-mosaic-pair .skill-tile:hover{transform:translateY(-3px);box-shadow:0 12px 32px #6966a51a}
+.skill-mosaic-pair .skill-art:before,.skill-mosaic-pair .skill-art:after{display:none}
+@media(max-width:1100px){.skill-showcase{grid-template-columns:185px minmax(0,1fr);gap:20px}
+.skill-mosaic-pair .skill-tile{padding:20px 17px 0}
+.skill-mosaic-pair .skill-tile h3{font-size:17px}
+.skill-demo-flow{gap:4px;padding-left:7px;padding-right:7px}
+.skill-demo-flow>span{font-size:8px;padding:8px 5px}}
+@media(max-width:800px){.skill-showcase{grid-template-columns:1fr}
+.skill-mosaic-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.skill-intro p{max-width:520px}
+.skill-demo-flow>span{font-size:9px}}
+@media(max-width:480px){.skill-mosaic-pair{grid-template-columns:1fr}
+.skill-mosaic-pair .skill-tile h3{min-height:0}
+.skill-mosaic-pair .skill-tile{min-height:280px}
+.skill-demo-flow>span{font-size:10px}}
+.skill-mosaic-pair .text-card-action:after{display:none}
+.skill-mosaic-pair .skill-art{z-index:0;background:none;border-radius:0}
+.skill-art .demo-check-row span{font-size:10px;line-height:1.5;text-shadow:none;color:#858ca6}
+.skill-art .demo-toolbar span{font-size:8px;line-height:1.5;text-shadow:none;color:#a1a9c2}
+.skill-art .skill-demo-flow>span{font-size:9px;line-height:1.5;text-shadow:none;color:#8c7bb8}
+.skill-mosaic-pair .skill-tile p{max-width:100%}
+.skill-mosaic-pair .skill-art{margin-top:auto;padding-top:25px;height:153px}
+.skill-demo-check{border-radius:12px;overflow:hidden;transform:none}
+.skill-mosaic-pair .skill-art{height:155px;padding-top:20px;padding-bottom:14px;align-items:center}
+.skill-demo-flow{margin-top:0}
+.skill-mosaic-pair .skill-tile{padding-bottom:10px}

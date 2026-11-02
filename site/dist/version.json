@@ -1,0 +1,7 @@
+{
+  "product": "Guojin UX Team",
+  "version": "0.3.8",
+  "releasedAt": "2026-10-21",
+  "visualVersion": 1,
+  "changes": "更新透明底团队 Logo，修复小屏侧栏展开时主内容排布与边缘衔接。"
+}

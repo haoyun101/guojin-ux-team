@@ -1,0 +1,849 @@
+{
+  "team": {
+    "name": "体验设计组",
+    "headline": "创造高效愉悦的工作体验",
+    "concept": "一致 · 确定",
+    "intro": "围绕“一致”和“确定”的设计理念，通过模块化解决方案，让产品设计与开发专注于更好的用户体验。"
+  },
+  "standards": [
+    {
+      "id": "standard-1",
+      "title": "C端客户端体验设计规范组件库",
+      "subtitle": "查看C端客户端体验设计规范组件库的应用要求与设计参考。",
+      "image": "assets/covers/standard-1.webp",
+      "url": "https://www.figma.com/design/zCOxOb0INHc9QnSrmWVVx7/%E3%80%90%E7%BB%84%E4%BB%B6%E3%80%91%E4%BD%A3%E9%87%91%E5%AE%9D%E7%BB%84%E4%BB%B6%E5%BA%93V2.0?node-id=5709-564&t=4SobaBcWPmoAegqg-1",
+      "updatedAt": "2026-10-12",
+      "owner": null,
+      "note": null,
+      "generatedFields": [
+        "subtitle"
+      ]
+    },
+    {
+      "id": "standard-2",
+      "title": "B端客户端体验设计规范组件库",
+      "subtitle": "查看B端客户端体验设计规范组件库的应用要求与设计参考。",
+      "image": "assets/covers/standard-2.webp",
+      "url": "https://www.figma.com/design/KCpwE2Lh1yCGQ86y8ckYFN/%E3%80%90%E7%A7%BB%E5%8A%A8%E7%AB%AF%E3%80%91%E6%96%B0%E7%89%88B%E7%AB%AF%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83%EF%BC%88%E5%BB%BA%E8%AE%BE%E4%B8%AD%EF%BC%89?node-id=0-1&t=edR4qjI4lC5Ju1RV-1",
+      "updatedAt": "2026-10-12",
+      "owner": null,
+      "note": null,
+      "generatedFields": [
+        "subtitle"
+      ]
+    },
+    {
+      "id": "standard-3",
+      "title": "B端网页端体验设计规范组件库",
+      "subtitle": "查看B端网页端体验设计规范组件库的应用要求与设计参考。",
+      "image": "assets/covers/standard-3.webp",
+      "url": "https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/%E3%80%90PC%E7%AB%AF%E3%80%91%E6%96%B0%E7%89%88B%E7%AB%AF%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83-%E5%BB%BA%E8%AE%BE%E4%B8%AD%EF%BC%89?node-id=3143-4909&t=ahXkC7owf5ILt8cj-1",
+      "updatedAt": "2026-10-12",
+      "owner": null,
+      "note": null,
+      "generatedFields": [
+        "subtitle"
+      ]
+    },
+    {
+      "id": "standard-4",
+      "title": "C端客户端首页运营规范V1.2",
+      "subtitle": "查看C端客户端首页运营规范V1.2的应用要求与设计参考。",
+      "image": "assets/covers/standard-4.webp",
+      "url": "https://www.figma.com/design/ptasY4gCPfj8CbZ5sPmqcv/%E3%80%90%E5%9B%BD%E9%87%91%E3%80%91%E5%9B%BD%E9%87%91%E4%BD%A3%E9%87%91%E5%AE%9D%E9%A6%96%E9%A1%B5%E8%BF%90%E8%90%A5%E8%A7%84%E8%8C%83V1.2?node-id=1059-1097",
+      "updatedAt": "2026-05-20",
+      "owner": null,
+      "note": "包含客户端其他位置",
+      "generatedFields": [
+        "subtitle"
+      ]
+    },
+    {
+      "id": "standard-5",
+      "title": "通用弹窗应用规范",
+      "subtitle": "查看通用弹窗应用规范的应用要求与设计参考。",
+      "image": "assets/covers/standard-5.webp",
+      "url": "https://www.figma.com/design/HufgjxNXS9KG5TP3Sypsz1/%E9%80%9A%E7%94%A8%E5%BC%B9%E7%AA%97%E5%BA%94%E7%94%A8%E8%A7%84%E8%8C%83?node-id=113-1455&t=tDaE5vTSV5v516Gy-1",
+      "updatedAt": "2024-07-17",
+      "owner": null,
+      "note": null,
+      "generatedFields": [
+        "subtitle"
+      ]
+    },
+    {
+      "id": "standard-6",
+      "title": "开屏广告规范",
+      "subtitle": "查看开屏广告规范的应用要求与设计参考。",
+      "image": "assets/covers/standard-6.webp",
+      "url": "https://www.figma.com/design/ycymlUPuMxtESeUKGW97Ej/%E5%BC%80%E5%B1%8F%E5%B9%BF%E5%91%8A%E8%A7%84%E8%8C%83?m=auto&t=jWtyfyJKlLADmW0c-6",
+      "updatedAt": "2025-10-12",
+      "owner": null,
+      "note": null,
+      "generatedFields": [
+        "subtitle"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI专区",
+      "en": "AI WORKSPACE",
+      "description": "文章与Skill，让AI融入设计工作。",
+      "empty": "AI文章与Skill即将收录",
+      "items": [
+        {
+          "id": "resource-5",
+          "title": "一致性检查skill",
+          "subtitle": "辅助检查界面设计的一致性，减少规范应用中的遗漏。",
+          "type": "skill",
+          "tags": [
+            "Skill"
+          ],
+          "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.0.0/design-consistency-skill-v1.0.0.zip"
+        },
+        {
+          "id": "resource-6",
+          "title": "AI时代体验设计工作流体系skill",
+          "subtitle": "将 AI 融入体验设计工作流，辅助需求梳理、设计探索与协作交付。",
+          "type": "skill",
+          "tags": [
+            "Skill"
+          ],
+          "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.0.0/ai-ux-skills-v1.0.0.zip",
+          "homeUrl": "reports/ai-design-workflow.html"
+        }
+      ],
+      "articleImage": "assets/content-cover.png",
+      "articleSource": "AI"
+    },
+    {
+      "id": "research",
+      "title": "体验调研",
+      "en": "EXPERIENCE RESEARCH",
+      "description": "理解真实需求，分享体验洞察。",
+      "empty": "体验调研报告即将收录",
+      "items": [
+        {
+          "id": "article-1",
+          "title": "行情交易竞品调研",
+          "subtitle": "对比证券产品的行情浏览与交易路径，整理关键场景的体验差异。",
+          "type": "article",
+          "tags": [
+            "竞品调研",
+            "移动端"
+          ],
+          "image": "assets/covers/article-1.webp",
+          "url": "https://www.figma.com/design/kvRhKAGPKvXwiTUNcliM5N/%E8%A1%8C%E6%83%85%E4%BA%A4%E6%98%93%E7%AB%9E%E5%93%81%E8%B0%83%E7%A0%94?node-id=1-4&t=KnYIc4KsSol2eiFG-1",
+          "owner": null,
+          "date": "2026-04-20",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2026-04-20"
+        },
+        {
+          "id": "article-2",
+          "title": "适老化产品设计-竞品分析调研",
+          "subtitle": "梳理适老化产品的信息呈现与操作方式，为移动端设计提供参考。",
+          "type": "article",
+          "tags": [
+            "竞品调研",
+            "移动端"
+          ],
+          "image": "assets/covers/article-2.webp",
+          "url": "https://www.figma.com/slides/I9RXLwzaATbnCdKJOiCgBX/2026%25E9%2580%2582%25E8%2580%2581%25E5%258C%2596%25E5%2588%2586%25E6%259E%2590?node-id=1-214&t=lOGOIfqmVQj2UJcX-0",
+          "owner": null,
+          "date": "2026-05-20",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2026-05-20"
+        },
+        {
+          "id": "article-3",
+          "title": "折叠屏竞品调研",
+          "subtitle": "观察折叠屏产品的布局适配与交互变化，梳理跨屏体验的设计要点。",
+          "type": "article",
+          "tags": [
+            "竞品调研",
+            "移动端"
+          ],
+          "image": "assets/covers/article-3.webp",
+          "url": "https://www.figma.com/design/WM7PcEzSSNvI5IvBnSa4sp/%E6%8A%98%E5%8F%A0%E5%B1%8F%E7%AB%9E%E5%93%81%E8%B0%83%E7%A0%94?node-id=57-16&t=A3JuraFeumk8qwlH-1",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-4",
+          "title": "智能体-竞品分析",
+          "subtitle": "对比智能体产品的对话、任务与反馈方式，探索金融场景的应用方向。",
+          "type": "article",
+          "tags": [
+            "竞品调研",
+            "移动端"
+          ],
+          "image": "assets/covers/article-4.webp",
+          "url": "https://www.figma.com/design/bwggR5Xl58V7uD8856l1jC/%E6%99%BA%E8%83%BD%E4%BD%93%E7%AB%9E%E5%93%81%E8%B0%83%E7%A0%94%E9%9B%86%E5%90%88%E7%89%88?node-id=491-463&t=VWDZrWLrdoiGz4Oz-1",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-5",
+          "title": "自研键盘竞品调研",
+          "subtitle": "整理自研键盘的输入、校验与反馈方式，对比关键操作的体验表现。",
+          "type": "article",
+          "tags": [
+            "竞品调研",
+            "移动端"
+          ],
+          "image": "assets/covers/article-5.webp",
+          "url": "https://www.figma.com/design/utRqRCcU4NzTNoYqVLFlQF/%E9%94%AE%E7%9B%98%E8%B0%83%E7%A0%94?node-id=136-5986&t=i49fKs3kIP0OcrKo-4",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-6",
+          "title": "蚂小财专项调研",
+          "subtitle": "围绕蚂小财的产品流程与交互表现，整理金融智能服务的体验观察。",
+          "type": "article",
+          "tags": [
+            "竞品调研",
+            "移动端"
+          ],
+          "image": "assets/covers/article-6.webp",
+          "url": "https://www.figma.com/design/EX8SnhfyyFym01yH3mGk3K/%E8%9A%82%E5%B0%8F%E8%B4%A2%E8%B0%83%E7%A0%94?m=auto&t=jWtyfyJKlLADmW0c-1",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topics",
+      "title": "专题分享",
+      "en": "TOPIC SHARING",
+      "description": "分享设计实践，沉淀专题思考。",
+      "empty": "专题分享即将收录",
+      "items": [
+        {
+          "id": "article-7",
+          "title": "通过AI辅助设计赋能业务与需求的工作场景",
+          "subtitle": "探索将 AI 引入需求理解、方案探索与设计协作的具体工作场景。",
+          "type": "article",
+          "tags": [
+            "AI",
+            "工作流"
+          ],
+          "image": "assets/covers/article-7.webp",
+          "url": "https://www.figma.com/design/6HVuy2Da8FFuGZe4BqGjiK/AI%E5%B7%A5%E4%BD%9C%E5%BA%94%E7%94%A8%E4%B8%8E%E5%88%9B%E4%BD%9C%E5%AE%9E%E8%B7%B5?node-id=0-1&t=xCun8xkOzNhou4eQ-1",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-8",
+          "title": "AIGC赋能设计智能技术驱动的创新应用探索",
+          "subtitle": "从 AIGC 的设计应用出发，分享智能技术带来的创作方式与实践思路。",
+          "type": "article",
+          "tags": [
+            "AI"
+          ],
+          "image": "assets/covers/article-8.webp",
+          "url": "https://www.figma.com/slides/ijqXt0YhacZEBQ3jdb1ogQ/AIGC%E8%B5%8B%E8%83%BD%E8%AE%BE%E8%AE%A1%EF%BC%9A%E6%99%BA%E8%83%BD%E6%8A%80%E6%9C%AF%E9%A9%B1%E5%8A%A8%E7%9A%84%E5%88%9B%E6%96%B0%E5%BA%94%E7%94%A8%E6%8E%A2%E7%B4%A2?node-id=9-108&t=90ici7ceLJb8CX0L-4",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-9",
+          "title": "基于体验标准化的创新设计",
+          "subtitle": "以体验标准化为基础，探讨设计一致性与创新方案之间的关系。",
+          "type": "article",
+          "tags": [
+            "体验设计"
+          ],
+          "image": "assets/covers/article-9.webp",
+          "url": "https://www.figma.com/slides/mxUZNqBf9pf4kqjPB1fLaK/%E3%80%90%E5%88%86%E4%BA%AB%E3%80%91%E5%9F%BA%E4%BA%8E%E4%BD%93%E9%AA%8C%E6%A0%87%E5%87%86%E5%8C%96%E7%9A%84%E5%88%9B%E6%96%B0%E8%AE%BE%E8%AE%A1?t=jWtyfyJKlLADmW0c-6",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-10",
+          "title": "搜索专项·调研汇报",
+          "subtitle": "围绕搜索场景梳理竞品体验与设计问题，分享专项调研的观察与思考。",
+          "type": "article",
+          "tags": [
+            "体验设计",
+            "产品设计"
+          ],
+          "image": "assets/covers/article-10.webp",
+          "url": "https://www.figma.com/slides/7khKfEIVZDm9c7aj39TdWa/%E6%90%9C%E7%B4%A2%E5%8A%9F%E8%83%BD%E8%B0%83%E7%A0%94?node-id=1-53&t=GiTuTZj5DhKzxMss-4",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-11",
+          "title": "分分钟了解产设研协同一体化工具基础篇",
+          "subtitle": "介绍产设研协同工具的基础使用方式，帮助团队理解协作流程与交付衔接。",
+          "type": "article",
+          "tags": [
+            "工作流"
+          ],
+          "image": "assets/covers/article-11.webp",
+          "url": "https://www.figma.com/slides/1w7sDmCmXpVDQM9sA28eA2/%25E3%2580%2590%25E5%2588%2586%25E4%25BA%25AB%25E3%2580%2591%25E5%2588%2586%25E5%2588%2586%25E9%2592%259F%25E4%25BA%2586%25E8%25A7%25A3%25E4%25BA%25A7%25E8%25AE%25BE%25E7%25A0%2594%25E5%258D%258F%25E5%2590%258C%25E4%25B8%2580%25E4%25BD%2593%25E5%258C%2596%25E5%25B7%25A5%25E5%2585%25B7-%25E5%259F%25BA%25E7%25A1%2580%25E7%25AF%2587?node-id=62-1427&t=Pwhes4LoaWrh9JQc-0",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-12",
+          "title": "佣金宝APP开户体验优化调研分析",
+          "subtitle": "梳理佣金宝 APP 开户流程中的体验问题与优化方向。",
+          "type": "article",
+          "tags": [
+            "体验设计"
+          ],
+          "image": "assets/covers/article-12.webp",
+          "url": "https://www.figma.com/design/4bwkguvhEetReINK90LQTJ/%E4%BD%A3%E9%87%91%E5%AE%9D%E5%BC%80%E6%88%B7%E5%88%86%E6%9E%90%E4%B8%8E%E8%B0%83%E7%A0%94?node-id=334-258&t=q3F2MWafCJRm3jLG-4",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-13",
+          "title": "APP版本更新提示专项调研",
+          "subtitle": "对比 APP 版本更新提示的时机、内容与交互方式，整理场景设计参考。",
+          "type": "article",
+          "tags": [
+            "体验设计"
+          ],
+          "image": "assets/covers/article-13.webp",
+          "url": "https://www.figma.com/design/DsBIIaF9tejPUMLuv06lk0/APP%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%E8%B0%83%E7%A0%94%E4%B8%8E%E5%88%86%E6%9E%90?node-id=64-19&t=Z5tEvwvLXqP9mXIP-1",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-14",
+          "title": "意见反馈专项调研",
+          "subtitle": "围绕意见反馈的入口、提交流程与结果反馈，梳理体验设计要点。",
+          "type": "article",
+          "tags": [
+            "体验设计"
+          ],
+          "image": "assets/covers/article-14.webp",
+          "url": "https://www.figma.com/design/3WTxSLhF51HCikldMjmWoZ/%E6%84%8F%E8%A7%81%E5%8F%8D%E9%A6%88%E5%8A%9F%E8%83%BD%E7%AB%9E%E5%93%81%E8%B0%83%E7%A0%94?node-id=80-289&t=Byt9cjQ6tHaFezVw-1",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        },
+        {
+          "id": "article-15",
+          "title": "佣金宝APP启动流程与弹窗交互",
+          "subtitle": "整理佣金宝 APP 启动流程中的弹窗场景与交互关系。",
+          "type": "article",
+          "tags": [
+            "体验设计"
+          ],
+          "image": "assets/covers/article-15.webp",
+          "url": "https://www.figma.com/slides/dUXNoQuGIfodTp4fOckBXE/APP%25E5%2590%25AF%25E5%258A%25A8--%25E5%25BC%25B9%25E7%25AA%2597%25E4%25BD%2593%25E9%25AA%258C%25E8%25B0%2583%25E7%25A0%2594%25E4%25B8%258E%25E4%25BC%2598%25E5%258C%2596?node-id=1-116&t=djYRjCRQzDf0kQbj-0",
+          "owner": null,
+          "date": null,
+          "generatedFields": [
+            "subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "精选好文",
+      "en": "DESIGN READING",
+      "items": [
+        {
+          "id": "article-33",
+          "title": "iPhone Duo 设计适配完全指南，UI/UX 设计师必看",
+          "subtitle": "梳理 iPhone Duo 的界面适配与交互设计要点，为 UI/UX 设计提供参考。",
+          "tags": [
+            "体验设计"
+          ],
+          "type": "article",
+          "image": "assets/covers/article-33.webp",
+          "url": "https://mp.weixin.qq.com/s/cwGdg3NvMZiMkmDK9jlseg?mpshare=1&scene=1&srcid=0923RgBNk7Gq730Nwgk8PlcT&sharer_shareinfo=449cbe754e619607a9809b67e80068fa&sharer_shareinfo_first=179d1d1a595ca59ccac7324384d8b303&version=5.0.12.95037&platform=mac#rd",
+          "date": "2026-09-23",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2026-09-23"
+        },
+        {
+          "id": "article-34",
+          "title": "Vibe Coding：C端AI创意平台设计新范式",
+          "subtitle": "探索 Vibe Coding 在 C 端 AI 创意平台中的应用与设计思路。",
+          "tags": [
+            "AI"
+          ],
+          "type": "article",
+          "image": "assets/covers/article-34.webp",
+          "url": "https://mp.weixin.qq.com/s/N6Z4EUxW5lNizheTajWKJQ?mpshare=1&scene=1&srcid=0917eohZyeJWxn94zuHgMRv0&sharer_shareinfo=b4e5c057ef49c284f20a03e450f4eb00&sharer_shareinfo_first=8e5a07a4ddf4b77ae6d941cd4c93ef25&version=5.0.12.95037&platform=mac#rd",
+          "date": "2026-09-09",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2026-09-09"
+        },
+        {
+          "id": "article-35",
+          "title": "干货｜Ant Design 定义 AI 界面设计新范式！",
+          "subtitle": "了解 Ant Design 关于 AI 界面设计的框架与交互范式。",
+          "tags": [
+            "AI"
+          ],
+          "type": "article",
+          "image": "assets/covers/article-35.webp",
+          "url": "https://mp.weixin.qq.com/s/YXpHg1F10kPJHUYXu4A6Xg?mpshare=1&scene=1&srcid=1219XuD0jgbiCJedkhQgfX22&sharer_shareinfo=419395551dbd0c5fec8526afe6b1bae7&sharer_shareinfo_first=f3c40227d1a2f8922e0c2b2f01f90f8d&version=5.0.12.95037&platform=mac#rd",
+          "date": "2024-12-09",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-12-09"
+        }
+      ]
+    },
+    {
+      "id": "journal",
+      "title": "周期刊物",
+      "en": "DESIGN JOURNAL",
+      "description": "产品体验专刊，持续分享产品观察与体验实践。",
+      "empty": "周期刊物即将收录",
+      "items": [
+        {
+          "id": "article-16",
+          "title": "产品体验专刊-第十七期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-16.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=242321472",
+          "owner": null,
+          "date": "2026-03-02",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2026-03-02",
+          "issue": 17
+        },
+        {
+          "id": "article-17",
+          "title": "产品体验专刊-第十六期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-17.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=227949749",
+          "owner": null,
+          "date": "2026-02-25",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2026-02-25",
+          "issue": 16
+        },
+        {
+          "id": "article-18",
+          "title": "产品体验专刊-第十五期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-18.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=207488371",
+          "owner": null,
+          "date": "2025-11-24",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2025-11-24",
+          "issue": 15
+        },
+        {
+          "id": "article-19",
+          "title": "产品体验专刊-第十四期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-19.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=201776162",
+          "owner": null,
+          "date": "2025-08-27",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2025-08-27",
+          "issue": 14
+        },
+        {
+          "id": "article-20",
+          "title": "产品体验专刊-第十三期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-20.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=170576619",
+          "owner": null,
+          "date": "2025-03-05",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2025-03-05",
+          "issue": 13
+        },
+        {
+          "id": "article-21",
+          "title": "产品体验专刊-第十二期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-21.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=154894681",
+          "owner": null,
+          "date": "2024-11-05",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-11-05",
+          "issue": 12
+        },
+        {
+          "id": "article-22",
+          "title": "产品体验专刊-第十一期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-22.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=138319827",
+          "owner": null,
+          "date": "2024-08-26",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-08-26",
+          "issue": 11
+        },
+        {
+          "id": "article-23",
+          "title": "产品体验专刊-第十期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-23.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=133631126",
+          "owner": null,
+          "date": "2024-07-30",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-07-30",
+          "issue": 10
+        },
+        {
+          "id": "article-24",
+          "title": "产品体验专刊-第九期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-24.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=123036339",
+          "owner": null,
+          "date": "2024-07-15",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-07-15",
+          "issue": 9
+        },
+        {
+          "id": "article-25",
+          "title": "产品体验专刊-第八期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-25.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=126467794",
+          "owner": null,
+          "date": "2024-07-03",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-07-03",
+          "issue": 8
+        },
+        {
+          "id": "article-26",
+          "title": "产品体验专刊-第七期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-26.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=126457562",
+          "owner": null,
+          "date": "2024-06-18",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-06-18",
+          "issue": 7
+        },
+        {
+          "id": "article-27",
+          "title": "产品体验专刊-第六期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-27.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=124251944",
+          "owner": null,
+          "date": "2024-06-07",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-06-07",
+          "issue": 6
+        },
+        {
+          "id": "article-28",
+          "title": "产品体验专刊-第五期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-28.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=106505791",
+          "owner": null,
+          "date": "2024-03-11",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-03-11",
+          "issue": 5
+        },
+        {
+          "id": "article-29",
+          "title": "产品体验专刊-第四期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-29.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=98414298",
+          "owner": null,
+          "date": "2024-01-23",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-01-23",
+          "issue": 4
+        },
+        {
+          "id": "article-30",
+          "title": "产品体验专刊-第三期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-30.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=98411717",
+          "owner": null,
+          "date": "2024-01-15",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-01-15",
+          "issue": 3
+        },
+        {
+          "id": "article-31",
+          "title": "产品体验专刊-第二期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-31.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=98404276",
+          "owner": null,
+          "date": "2024-01-08",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-01-08",
+          "issue": 2
+        },
+        {
+          "id": "article-32",
+          "title": "产品体验专刊-第一期",
+          "subtitle": "汇集产品观察与体验设计实践，查看本期产品体验专刊。",
+          "type": "article",
+          "tags": [],
+          "image": "assets/covers/article-32.webp",
+          "url": "https://confluence.gjzq.cn/pages/viewpage.action?pageId=96149948",
+          "owner": null,
+          "date": "2024-01-02",
+          "generatedFields": [
+            "subtitle"
+          ],
+          "updatedAt": "2024-01-02",
+          "issue": 1
+        }
+      ]
+    },
+    {
+      "id": "downloads",
+      "title": "资源下载",
+      "en": "DESIGN RESOURCES",
+      "description": "字体、工具与品牌设计资源。",
+      "empty": "字体与工具下载链接即将收录",
+      "items": [
+        {
+          "id": "resource-1",
+          "title": "字体安装包",
+          "subtitle": "查看字体使用说明，下载完整合集或按需单独下载。",
+          "type": "resource",
+          "tags": [
+            "字体"
+          ],
+          "url": "reports/font-downloads.html"
+        },
+        {
+          "id": "resource-2",
+          "title": "figma 安装包",
+          "subtitle": "查看 Figma 安装资源与获取方式。",
+          "type": "resource",
+          "tags": [
+            "设计工具"
+          ],
+          "url": "https://doc.weixin.qq.com/doc/w3_ATsAlgYuADYCNKhPi8Nh1QrKdP5ZA?scode=AK4ABAemABEB1y7h2JATsAlgYuADY"
+        },
+        {
+          "id": "resource-7",
+          "title": "Figma Chrome 扩展",
+          "subtitle": "将网页整页或选中元素捕获到 Figma，转换为可编辑设计图层或交互代码图层。",
+          "type": "resource",
+          "tags": [
+            "设计工具"
+          ],
+          "url": "https://chromewebstore.google.com/detail/figma/fkmaohpngenfoccdgceedjkfhkdcohmg"
+        },
+        {
+          "id": "resource-3",
+          "title": "Photoshop 2024 下载资源（仅供学习）",
+          "subtitle": "下载提供的原压缩包，内含下载指引及种子文件。",
+          "type": "resource",
+          "tags": [
+            "设计工具"
+          ],
+          "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.0.1/Adobe_Photoshop_2024_v25-study.zip"
+        },
+        {
+          "id": "resource-4",
+          "title": "sketch 安装包",
+          "subtitle": "查看 Sketch 安装资源与获取方式。",
+          "type": "resource",
+          "tags": [
+            "设计工具"
+          ],
+          "url": "https://doc.weixin.qq.com/doc/w3_ATsAlgYuADYCNbK0UjhfzQk66dmQb?scode=AK4ABAemABEzWHnib5ATsAlgYuADY"
+        },
+        {
+          "id": "resource-8",
+          "title": "国金证券客户端 Logo",
+          "subtitle": "查看默认图标与历史版本，支持预览、单独下载与下载全部。",
+          "type": "resource",
+          "tags": [
+            "品牌素材"
+          ],
+          "url": "reports/brand-resources.html?type=client"
+        },
+        {
+          "id": "resource-9",
+          "title": "国金证券公司 Logo",
+          "subtitle": "预览浅色、深色背景使用的公司 Logo，按需下载。",
+          "type": "resource",
+          "tags": [
+            "品牌素材"
+          ],
+          "url": "reports/brand-resources.html?type=company"
+        },
+        {
+          "id": "resource-10",
+          "title": "AI 投顾资源",
+          "subtitle": "预览 7 个人物造型及 18 份 Logo，支持单独下载与下载全部。",
+          "type": "resource",
+          "tags": [
+            "品牌素材"
+          ],
+          "url": "reports/brand-resources.html?type=ai"
+        },
+        {
+          "id": "resource-11",
+          "title": "刷新加载 GIF",
+          "subtitle": "Logo 与 Logo＋国金证券文字两种动效，支持黑肤、白肤预览与下载。",
+          "type": "resource",
+          "tags": [
+            "品牌素材"
+          ],
+          "url": "reports/brand-resources.html?type=loading"
+        }
+      ]
+    }
+  ],
+  "homeLimit": 3,
+  "site": {
+    "version": "0.3.8",
+    "updatedAt": "2026-10-21"
+  },
+  "competitorReports": [
+    {
+      "id": "competitor-report-1",
+      "title": "本次共扫描 27 家证券金融 App，覆盖产品、视觉、交互、社区、商业五个维度",
+      "subtitle": "分享下9月下半月的竞品观测报告（2026.09.16-09.30）》，本次共扫描 27 家证券金融 App，覆盖产品、视觉、交互、社区、商业五个维度，每条动态都附了来源",
+      "type": "article",
+      "tags": [
+        "竞品观测"
+      ],
+      "image": "assets/content-cover.png",
+      "url": "reports/competitor-2026-09-30.html",
+      "period": "2026.09.16-09.30",
+      "attachment": "证券金融竞品半月度情报扫描-2026-09-30.html",
+      "generatedFields": [
+        "image"
+      ],
+      "label": "竞品观测报告"
+    }
+  ]
+}

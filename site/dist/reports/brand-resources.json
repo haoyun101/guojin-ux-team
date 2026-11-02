@@ -1,0 +1,525 @@
+{
+  "client": {
+    "title": "国金证券客户端 Logo",
+    "intro": "默认图标与历史版本，按使用场景选择下载。",
+    "bundle": "guojin-client-logos-v1.1.1.zip",
+    "items": [
+      {
+        "title": "国金证券客户端默认图标",
+        "section": "默认图标",
+        "badge": "默认",
+        "date": "",
+        "file": "client-default.png",
+        "format": "PNG / SVG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-default.png",
+        "preview": "../assets/brand/client-default.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-default.png"
+          },
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-default.svg"
+          }
+        ]
+      },
+      {
+        "title": "客户端图标 · 2025",
+        "section": "历史版本",
+        "badge": "2025",
+        "date": "2025",
+        "file": "client-guojin-client-2025.png",
+        "format": "PNG / SVG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-guojin-client-2025.png",
+        "preview": "../assets/brand/client-guojin-client-2025.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-guojin-client-2025.png"
+          },
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-guojin-client-2025.svg"
+          }
+        ]
+      },
+      {
+        "title": "客户端图标 · 早期版本",
+        "section": "历史版本",
+        "badge": "时间未标注",
+        "date": "",
+        "file": "client-guojin-client-original.png",
+        "format": "PNG / SVG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-guojin-client-original.png",
+        "preview": "../assets/brand/client-guojin-client-original.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-guojin-client-original.png"
+          },
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-guojin-client-original.svg"
+          }
+        ]
+      },
+      {
+        "title": "佣金宝字标",
+        "section": "字标",
+        "badge": "",
+        "date": "",
+        "file": "client-yongjinbao-wordmark.png",
+        "format": "PNG / SVG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-yongjinbao-wordmark.png",
+        "preview": "../assets/brand/client-yongjinbao-wordmark.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-yongjinbao-wordmark.png"
+          },
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/client-yongjinbao-wordmark.svg"
+          }
+        ]
+      }
+    ],
+    "downloadAll": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/guojin-client-logos-v1.2.0.zip"
+  },
+  "company": {
+    "title": "国金证券公司 Logo",
+    "intro": "适用于浅色与深色背景的公司标识。",
+    "bundle": "guojin-company-logos-v1.1.1.zip",
+    "items": [
+      {
+        "title": "深色背景使用",
+        "section": "Logo",
+        "badge": "",
+        "date": "",
+        "file": "company-company-dark-background.png",
+        "format": "PNG / SVG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/company-company-dark-background.png",
+        "preview": "../assets/brand/company-company-dark-background.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/company-company-dark-background.png"
+          },
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/company-company-dark-background.svg"
+          }
+        ]
+      },
+      {
+        "title": "浅色背景使用",
+        "section": "Logo",
+        "badge": "",
+        "date": "",
+        "file": "company-company-light-background.png",
+        "format": "PNG / SVG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/company-company-light-background.png",
+        "preview": "../assets/brand/company-company-light-background.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/company-company-light-background.png"
+          },
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/company-company-light-background.svg"
+          }
+        ]
+      }
+    ],
+    "downloadAll": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/guojin-company-logos-v1.2.0.zip"
+  },
+  "ai": {
+    "title": "AI 投顾资源",
+    "intro": "人物形象与不同使用环境的 Logo。",
+    "bundle": "ai-advisor-assets-v1.1.1.zip",
+    "items": [
+      {
+        "title": "AI股票解套",
+        "section": "人物形象",
+        "badge": "",
+        "date": "",
+        "file": "ai-person-stock-recovery.png",
+        "format": "PNG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-stock-recovery.png",
+        "preview": "../assets/brand/ai-person-stock-recovery.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-stock-recovery.png"
+          }
+        ]
+      },
+      {
+        "title": "AI选行业",
+        "section": "人物形象",
+        "badge": "",
+        "date": "",
+        "file": "ai-person-industry.png",
+        "format": "PNG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-industry.png",
+        "preview": "../assets/brand/ai-person-industry.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-industry.png"
+          }
+        ]
+      },
+      {
+        "title": "AI查信号",
+        "section": "人物形象",
+        "badge": "",
+        "date": "",
+        "file": "ai-person-signals.png",
+        "format": "PNG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-signals.png",
+        "preview": "../assets/brand/ai-person-signals.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-signals.png"
+          }
+        ]
+      },
+      {
+        "title": "AI选好股",
+        "section": "人物形象",
+        "badge": "",
+        "date": "",
+        "file": "ai-person-stocks.png",
+        "format": "PNG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-stocks.png",
+        "preview": "../assets/brand/ai-person-stocks.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-stocks.png"
+          }
+        ]
+      },
+      {
+        "title": "AI选好基",
+        "section": "人物形象",
+        "badge": "",
+        "date": "",
+        "file": "ai-person-funds.png",
+        "format": "PNG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-funds.png",
+        "preview": "../assets/brand/ai-person-funds.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-funds.png"
+          }
+        ]
+      },
+      {
+        "title": "AI影子账户",
+        "section": "人物形象",
+        "badge": "",
+        "date": "",
+        "file": "ai-person-shadow-account.png",
+        "format": "PNG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-shadow-account.png",
+        "preview": "../assets/brand/ai-person-shadow-account.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-shadow-account.png"
+          }
+        ]
+      },
+      {
+        "title": "AI基金回本",
+        "section": "人物形象",
+        "badge": "",
+        "date": "",
+        "file": "ai-person-fund-recovery.png",
+        "format": "PNG",
+        "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-fund-recovery.png",
+        "preview": "../assets/brand/ai-person-fund-recovery.png",
+        "formats": [
+          {
+            "label": "PNG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-person-fund-recovery.png"
+          }
+        ]
+      },
+      {
+        "title": "国金证券 × AI 投顾",
+        "section": "Logo",
+        "format": "SVG",
+        "preview": "../assets/brand/ai-logo-05.svg",
+        "formats": [
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-05.svg"
+          }
+        ],
+        "variants": [
+          {
+            "label": "通用环境 01",
+            "preview": "../assets/brand/ai-logo-05.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-05.svg",
+            "background": "#ffffff"
+          },
+          {
+            "label": "深色环境",
+            "preview": "../assets/brand/ai-logo-01.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-01.svg",
+            "background": "#292730"
+          },
+          {
+            "label": "金色环境",
+            "preview": "../assets/brand/ai-logo-02.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-02.svg",
+            "background": "#CC9F67"
+          },
+          {
+            "label": "红色环境",
+            "preview": "../assets/brand/ai-logo-03.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-03.svg",
+            "background": "#c82835"
+          },
+          {
+            "label": "彩色环境",
+            "preview": "../assets/brand/ai-logo-04.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-04.svg",
+            "background": "#426cce"
+          },
+          {
+            "label": "通用环境 02",
+            "preview": "../assets/brand/ai-logo-06.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-06.svg",
+            "background": "#ffffff"
+          },
+          {
+            "label": "会务环境",
+            "preview": "../assets/brand/ai-logo-07.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-07.svg",
+            "background": "#252630"
+          }
+        ]
+      },
+      {
+        "title": "国金证券 × AI+投顾",
+        "section": "Logo",
+        "format": "SVG",
+        "preview": "../assets/brand/ai-logo-09.svg",
+        "formats": [
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-09.svg"
+          }
+        ],
+        "variants": [
+          {
+            "label": "AI+投顾·通用 01",
+            "preview": "../assets/brand/ai-logo-09.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-09.svg",
+            "background": "#ffffff"
+          },
+          {
+            "label": "AI+投顾·通用 02",
+            "preview": "../assets/brand/ai-logo-10.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-10.svg",
+            "background": "#ffffff"
+          },
+          {
+            "label": "AI+投顾·彩色",
+            "preview": "../assets/brand/ai-logo-11.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-11.svg",
+            "background": "#426cce"
+          },
+          {
+            "label": "AI+投顾·会务",
+            "preview": "../assets/brand/ai-logo-12.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-12.svg",
+            "background": "#252630"
+          },
+          {
+            "label": "AI+投顾·金色",
+            "preview": "../assets/brand/ai-logo-13.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-13.svg",
+            "background": "#CC9F67"
+          },
+          {
+            "label": "AI+投顾·通用 03",
+            "preview": "../assets/brand/ai-logo-14.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-14.svg",
+            "background": "#ffffff"
+          },
+          {
+            "label": "AI+投顾·深色",
+            "preview": "../assets/brand/ai-logo-15.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-15.svg",
+            "background": "#292730"
+          }
+        ]
+      },
+      {
+        "title": "国金 AI 投顾",
+        "section": "Logo",
+        "format": "SVG",
+        "preview": "../assets/brand/ai-logo-with-guojin.svg",
+        "formats": [
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-with-guojin.svg"
+          }
+        ],
+        "variants": [
+          {
+            "label": "国金 AI 投顾 · 通用",
+            "preview": "../assets/brand/ai-logo-with-guojin.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-with-guojin.svg",
+            "background": "#ffffff"
+          }
+        ]
+      },
+      {
+        "title": "国金 AI+投顾",
+        "section": "Logo",
+        "format": "SVG",
+        "preview": "../assets/brand/ai-logo-08.svg",
+        "formats": [
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-08.svg"
+          }
+        ],
+        "variants": [
+          {
+            "label": "国金 AI+投顾",
+            "preview": "../assets/brand/ai-logo-08.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-08.svg",
+            "background": "#ffffff"
+          }
+        ]
+      },
+      {
+        "title": "AI+投顾",
+        "section": "Logo",
+        "format": "SVG",
+        "preview": "../assets/brand/ai-logo-compact.svg",
+        "formats": [
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-compact.svg"
+          }
+        ],
+        "variants": [
+          {
+            "label": "AI+投顾",
+            "preview": "../assets/brand/ai-logo-compact.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-compact.svg",
+            "background": "#ffffff"
+          }
+        ]
+      },
+      {
+        "title": "国金 AI 投顾 · 印刷细体",
+        "section": "Logo",
+        "format": "SVG",
+        "preview": "../assets/brand/ai-logo-print-thin.svg",
+        "formats": [
+          {
+            "label": "SVG",
+            "url": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-print-thin.svg"
+          }
+        ],
+        "variants": [
+          {
+            "label": "国金 AI 投顾 · 印刷细体",
+            "preview": "../assets/brand/ai-logo-print-thin.svg",
+            "download": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-logo-print-thin.svg",
+            "background": "#ffffff"
+          }
+        ]
+      }
+    ],
+    "downloadAll": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-advisor-assets-v1.2.0.zip",
+    "tabs": [
+      {
+        "id": "people",
+        "title": "人物形象",
+        "section": "人物形象",
+        "downloadAll": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-advisor-people-v1.2.0.zip"
+      },
+      {
+        "id": "logos",
+        "title": "Logo",
+        "section": "Logo",
+        "downloadAll": "https://github.com/haoyun101/guojin-ux-resources/releases/download/v1.2.0/ai-advisor-logos-v1.2.0.zip"
+      }
+    ]
+  },
+  "loading": {
+    "title": "刷新加载 GIF",
+    "intro": "Logo 与 Logo＋国金证券文字两种形式，分别提供黑肤、白肤版本。",
+    "items": [
+      {
+        "title": "Logo",
+        "section": "刷新加载 GIF",
+        "format": "GIF",
+        "file": "loading-logo.gif",
+        "preview": "../assets/brand/loading-logo-dark.gif",
+        "formats": [
+          {
+            "label": "GIF",
+            "url": "../assets/brand/loading-logo-dark.gif"
+          }
+        ],
+        "variants": [
+          {
+            "label": "黑肤",
+            "preview": "../assets/brand/loading-logo-dark.gif",
+            "download": "../assets/brand/loading-logo-dark.gif",
+            "background": "#ffffff"
+          },
+          {
+            "label": "白肤",
+            "preview": "../assets/brand/loading-logo-light.gif",
+            "download": "../assets/brand/loading-logo-light.gif",
+            "background": "#292730"
+          }
+        ]
+      },
+      {
+        "title": "Logo＋国金证券文字",
+        "section": "刷新加载 GIF",
+        "format": "GIF",
+        "file": "loading-logo-wordmark.gif",
+        "preview": "../assets/brand/loading-logo-wordmark-dark.gif",
+        "formats": [
+          {
+            "label": "GIF",
+            "url": "../assets/brand/loading-logo-wordmark-dark.gif"
+          }
+        ],
+        "variants": [
+          {
+            "label": "黑肤",
+            "preview": "../assets/brand/loading-logo-wordmark-dark.gif",
+            "download": "../assets/brand/loading-logo-wordmark-dark.gif",
+            "background": "#ffffff"
+          },
+          {
+            "label": "白肤",
+            "preview": "../assets/brand/loading-logo-wordmark-light.gif",
+            "download": "../assets/brand/loading-logo-wordmark-light.gif",
+            "background": "#292730"
+          }
+        ]
+      }
+    ],
+    "downloadAll": "../assets/brand/guojin-loading-gifs.zip"
+  }
+}
