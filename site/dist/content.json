@@ -83,6 +83,36 @@
       "generatedFields": [
         "subtitle"
       ]
+    },
+    {
+      "id": "standard-7",
+      "title": "C端客户端体验设计规范组件库 站点",
+      "subtitle": "在线查看C端客户端体验设计规范组件库。",
+      "image": "assets/covers/standard-1.webp",
+      "url": "https://gjzq-design-mobile.netlify.app/",
+      "tags": [
+        "规范站点"
+      ]
+    },
+    {
+      "id": "standard-8",
+      "title": "B端客户端体验设计规范组件库 站点",
+      "subtitle": "在线查看B端客户端体验设计规范组件库。",
+      "image": "assets/covers/standard-2.webp",
+      "url": "https://gjb2bmobile.netlify.app/preview/#overview",
+      "tags": [
+        "规范站点"
+      ]
+    },
+    {
+      "id": "standard-9",
+      "title": "B端网页端体验设计规范组件库 站点",
+      "subtitle": "在线查看B端网页端体验设计规范组件库。",
+      "image": "assets/covers/standard-3.webp",
+      "url": "https://gjb2b.netlify.app/#overview",
+      "tags": [
+        "规范站点"
+      ]
     }
   ],
   "sections": [
@@ -113,6 +143,28 @@
           ],
           "url": "https://github.com/haoyun101/guojin-ux-team/releases/download/v1.0.0/ai-ux-skills-v1.0.0.zip",
           "homeUrl": "reports/ai-design-workflow.html"
+        },
+        {
+          "id": "resource-12",
+          "title": "B端平台界面设计Skill-桌面端",
+          "subtitle": "下载B端平台界面设计Skill-桌面端。",
+          "type": "skill",
+          "tags": [
+            "Skill",
+            "B端"
+          ],
+          "url": "https://github.com/qzhang8365-lgtm/GJ_B2B_PC/releases/download/v1.1.1/gj-b2b-pc-design-skill-v1.1.1.zip"
+        },
+        {
+          "id": "resource-13",
+          "title": "B端平台界面设计Skill-移动端",
+          "subtitle": "下载B端平台界面设计Skill-移动端。",
+          "type": "skill",
+          "tags": [
+            "Skill",
+            "B端"
+          ],
+          "url": "https://github.com/qzhang8365-lgtm/GJ_B2B_Mobile/releases/download/v1.0.1/gj-b2b-mobile-design-skill-v1.0.1.zip"
         }
       ],
       "articleImage": "assets/content-cover.png",
@@ -818,31 +870,84 @@
             "品牌素材"
           ],
           "url": "reports/brand-resources.html?type=loading"
+        },
+        {
+          "id": "resource-14",
+          "title": "B端磨砂玻璃Icon制作平台",
+          "subtitle": "访问B端磨砂玻璃Icon制作平台。",
+          "type": "resource",
+          "tags": [
+            "设计工具"
+          ],
+          "url": "https://glassicon.netlify.app"
         }
       ]
     }
   ],
   "homeLimit": 3,
   "site": {
-    "version": "0.3.8",
-    "updatedAt": "2026-10-21"
+    "version": "0.4.0",
+    "updatedAt": "2026-12-01"
   },
   "competitorReports": [
     {
-      "id": "competitor-report-1",
-      "title": "本次共扫描 27 家证券金融 App，覆盖产品、视觉、交互、社区、商业五个维度",
-      "subtitle": "分享下9月下半月的竞品观测报告（2026.09.16-09.30）》，本次共扫描 27 家证券金融 App，覆盖产品、视觉、交互、社区、商业五个维度，每条动态都附了来源",
+      "id": "competitor-2026-10-31",
+      "title": "2026.10.16-10.31 27家证券金融App竞品观测报告",
+      "subtitle": "观测周期：2026.10.16-10.31",
       "type": "article",
       "tags": [
-        "竞品观测"
+        "竞品分析报告"
+      ],
+      "image": "assets/content-cover.png",
+      "url": "reports/competitor-2026-10-31.html",
+      "period": "2026.10.16-10.31",
+      "updatedAt": "2026-10-31",
+      "attachment": "证券金融竞品半月度情报扫描-2026-10-31.html",
+      "label": "竞品观测报告"
+    },
+    {
+      "id": "competitor-2026-10-15",
+      "title": "2026.10.01-10.15 27家证券金融App竞品观测报告",
+      "subtitle": "观测周期：2026.10.01-10.15",
+      "type": "article",
+      "tags": [
+        "竞品分析报告"
+      ],
+      "image": "assets/content-cover.png",
+      "url": "reports/competitor-2026-10-15.html",
+      "period": "2026.10.01-10.15",
+      "updatedAt": "2026-10-15",
+      "attachment": "证券金融竞品半月度情报扫描-2026-10-15.html",
+      "label": "竞品观测报告"
+    },
+    {
+      "id": "competitor-2026-09-30",
+      "title": "2026.09.16-09.30 27家证券金融App竞品观测报告",
+      "subtitle": "观测周期：2026.09.16-09.30",
+      "type": "article",
+      "tags": [
+        "竞品分析报告"
       ],
       "image": "assets/content-cover.png",
       "url": "reports/competitor-2026-09-30.html",
       "period": "2026.09.16-09.30",
+      "updatedAt": "2026-09-30",
       "attachment": "证券金融竞品半月度情报扫描-2026-09-30.html",
-      "generatedFields": [
-        "image"
+      "label": "竞品观测报告"
+    },
+    {
+      "id": "competitor-2026-09-15",
+      "title": "2026.09.01-09.15 27家证券金融App竞品观测报告",
+      "subtitle": "观测周期：2026.09.01-09.15",
+      "type": "article",
+      "tags": [
+        "竞品分析报告"
       ],
+      "image": "assets/content-cover.png",
+      "url": "reports/competitor-2026-09-15.html",
+      "period": "2026.09.01-09.15",
+      "updatedAt": "2026-09-15",
+      "attachment": "证券金融竞品半月度情报扫描-2026-09-15.html",
       "label": "竞品观测报告"
     }
   ]

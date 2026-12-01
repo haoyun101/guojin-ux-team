@@ -1,7 +1,7 @@
 {
   "product": "Guojin UX Team",
-  "version": "0.3.8",
-  "releasedAt": "2026-10-21",
+  "version": "0.4.0",
+  "releasedAt": "2026-12-01",
   "visualVersion": 1,
-  "changes": "更新透明底团队 Logo，修复小屏侧栏展开时主内容排布与边缘衔接。"
+  "changes": "新增竞品分析报告筛选及四期报告，首页展示最新一期；新增三个规范站点、两个B端设计Skill和Icon制作平台。"
 }
